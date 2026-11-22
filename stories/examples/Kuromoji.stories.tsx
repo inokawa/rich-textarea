@@ -92,11 +92,7 @@ export const Kuromoji: StoryObj = {
 
     useEffect(() => {
       (async () => {
-        const tokenizer = await getTokenizer({
-          dicPath: (import.meta as any).env.STORYBOOK_DEPLOY
-            ? "/rich-textarea/dict"
-            : "/dict",
-        });
+        const tokenizer = await getTokenizer();
         setTokenizer(tokenizer);
       })();
     }, []);
@@ -111,7 +107,7 @@ export const Kuromoji: StoryObj = {
         >
           {(v) => {
             if (!tokenizer) return v;
-            const tokens = tokenizer.tokenize(text);
+            const tokens = tokenizer.tokenizeForSentence(text);
             return tokens.map((token) => {
               return (
                 <Mark key={token.word_position} token={token}>
