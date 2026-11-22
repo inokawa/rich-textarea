@@ -10,7 +10,7 @@ exports[`match > double matchers 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -72,7 +72,7 @@ exports[`match > double matchers 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -90,7 +90,7 @@ exports[`match > emoji 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         Lorem
         <span
@@ -154,7 +154,7 @@ exports[`match > emoji 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem😇 ipsum dolor sit amet👨‍👩‍👧‍👦 Lorem ipsum dolor👍🏽 sit amet Lorem👩‍💻 ipsum dolor sit amet
     </textarea>
@@ -172,7 +172,7 @@ exports[`match > japanese 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         <span
           style="background: yellow;"
@@ -383,7 +383,7 @@ exports[`match > japanese 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       あのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら、うつくしい森で飾られたモリーオ市、郊外のぎらぎらひかる草の波。
     </textarea>
@@ -401,7 +401,7 @@ exports[`match > match many 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -440,7 +440,7 @@ exports[`match > match many 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -458,7 +458,7 @@ exports[`match > match one 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         Lorem 
         <span
@@ -475,7 +475,7 @@ exports[`match > match one 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -493,7 +493,7 @@ exports[`match > triple matchers 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         <span
           style="background-color: lightgray;"
@@ -571,7 +571,7 @@ exports[`match > triple matchers 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -589,7 +589,7 @@ exports[`smoke > controlled 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         <span
           style="color: red;"
@@ -703,7 +703,7 @@ exports[`smoke > controlled 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -721,7 +721,7 @@ exports[`smoke > uncontrolled 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         <span
           style="color: red;"
@@ -835,7 +835,7 @@ exports[`smoke > uncontrolled 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -853,7 +853,7 @@ exports[`style textarea > background 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -870,7 +870,7 @@ exports[`style textarea > background 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -888,7 +888,7 @@ exports[`style textarea > background-color 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -905,7 +905,7 @@ exports[`style textarea > background-color 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -923,7 +923,7 @@ exports[`style textarea > border 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 1px transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 1px solid transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -940,7 +940,7 @@ exports[`style textarea > border 1`] = `
       </div>
     </div>
     <textarea
-      style="border: 1px solid blue; background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="border: 1px solid blue; background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -958,7 +958,7 @@ exports[`style textarea > border-color 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -975,7 +975,7 @@ exports[`style textarea > border-color 1`] = `
       </div>
     </div>
     <textarea
-      style="border-color: blue; background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="border-color: blue; background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -993,7 +993,7 @@ exports[`style textarea > caret-color 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1010,7 +1010,7 @@ exports[`style textarea > caret-color 1`] = `
       </div>
     </div>
     <textarea
-      style="caret-color: blue; background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="caret-color: blue; background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1028,7 +1028,7 @@ exports[`style textarea > color 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1045,7 +1045,7 @@ exports[`style textarea > color 1`] = `
       </div>
     </div>
     <textarea
-      style="color: blue; background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="color: blue; background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1063,7 +1063,7 @@ exports[`style textarea > width & height 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1080,7 +1080,7 @@ exports[`style textarea > width & height 1`] = `
       </div>
     </div>
     <textarea
-      style="width: 123px; height: 456px; background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="width: 123px; height: 456px; background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1098,7 +1098,7 @@ exports[`style value > background 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1115,7 +1115,7 @@ exports[`style value > background 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1133,7 +1133,7 @@ exports[`style value > border 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1150,7 +1150,7 @@ exports[`style value > border 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1168,7 +1168,7 @@ exports[`style value > color 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span
@@ -1185,7 +1185,7 @@ exports[`style value > color 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
@@ -1203,7 +1203,7 @@ exports[`style value > decoration 1`] = `
     >
       <div
         aria-hidden="true"
-        style="width: 0px; transform: translate(0px, 0px); pointer-events: none; user-select: none; -webkit-user-select: none; box-sizing: content-box; text-size-adjust: 100%; -webkit-text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: transparent; font-size: medium; font-family: "depends on user agent"; font-style: normal; font-weight: normal; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-align-last: auto; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing-trim: normal; text-autospace: normal; tab-size: 8;"
+        style="width: 0px; transform: translate(0px); pointer-events: none; user-select: none; box-sizing: content-box; text-size-adjust: 100%; direction: ltr; unicode-bidi: normal; padding: 0px; margin: 0px; border: 0px transparent; font-size: 16px; font-family: monospace; font-style: normal; font-variant: normal; font-weight: 400; font-width: 100%; font-size-adjust: none; font-kerning: auto; font-feature-settings: normal; font-variation-settings: normal; font-optical-sizing: auto; font-synthesis-weight: auto; font-synthesis-style: auto; font-synthesis-small-caps: auto; text-rendering: auto; text-align: start; text-justify: auto; text-transform: none; text-indent: 0px; letter-spacing: normal; word-spacing: normal; line-height: normal; white-space: pre-wrap; word-break: normal; overflow-wrap: normal; line-break: auto; hyphens: manual; hyphenate-character: auto; hyphenate-limit-chars: auto; text-wrap-style: auto; hanging-punctuation: none; text-spacing: normal; tab-size: 8;"
       >
         L
         <span>
@@ -1218,7 +1218,7 @@ exports[`style value > decoration 1`] = `
       </div>
     </div>
     <textarea
-      style="background: transparent; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
+      style="background: none; margin: 0px; vertical-align: top; -webkit-text-fill-color: transparent; text-decoration-color: transparent; text-shadow: none;"
     >
       Lorem ipsum dolor sit amet
     </textarea>
