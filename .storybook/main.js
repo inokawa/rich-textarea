@@ -26,4 +26,5 @@ export default {
       },
     });
   },
+  storySorts: [{ order: ["basics", ["Textarea", "Input"]] }],
 };
