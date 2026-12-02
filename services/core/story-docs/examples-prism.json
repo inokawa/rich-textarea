@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-prism": {
+      "id": "examples-prism",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Prism.stories.tsx",
+      "import": "import { Highlight } from 'prism-react-renderer';\nimport { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-prism--prism": {
+          "id": "examples-prism--prism",
+          "name": "Prism",
+          "snippet": "const Prism = () => {\n  const [text, setText] = useState(\n    `import React, { useState } from \"react\";\n\nfunction Example() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>You clicked {count} times</p>\n      <button onClick={() => setCount(count + 1)}>\n        Click me\n      </button>\n    </div>\n  );\n}`\n  );\n  return (\n    <div>\n      <div>\n        <button\n          onClick={async () =>\n            setText(\n              await prettier.format(text, {\n                parser: \"typescript\",\n                plugins: [typescript, estree],\n              })\n            )\n          }\n        >\n          format\n        </button>\n      </div>\n      <div>\n        <RichTextarea\n          style={style}\n          onChange={(e) => setText(e.target.value)}\n          value={text}\n          autoHeight\n        >\n          {renderer}\n        </RichTextarea>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Prism = () => {\n  const [text, setText] = useState(\n    `import React, { useState } from \"react\";\n\nfunction Example() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>You clicked {count} times</p>\n      <button onClick={() => setCount(count + 1)}>\n        Click me\n      </button>\n    </div>\n  );\n}`\n  );\n  return (\n    <div>\n      <div>\n        <button\n          onClick={async () =>\n            setText(\n              await prettier.format(text, {\n                parser: \"typescript\",\n                plugins: [typescript, estree],\n              })\n            )\n          }\n        >\n          format\n        </button>\n      </div>\n      <div>\n        <RichTextarea\n          style={style}\n          onChange={(e) => setText(e.target.value)}\n          value={text}\n          autoHeight\n        >\n          {renderer}\n        </RichTextarea>\n      </div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

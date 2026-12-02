@@ -1,0 +1,124 @@
+{
+  "components": {
+    "examples-kuromoji": {
+      "id": "examples-kuromoji",
+      "path": "./stories/examples/Kuromoji.stories.tsx",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RichTextarea",
+        "exportName": "RichTextarea",
+        "filePath": "src/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "Renderer"
+            },
+            "description": "\nRender function to create customized view from value.\n\nThis function should return ReactNodes which texts are positioned the same as textarea (see examples for detailed usage).\n\nOn the rendered nodes, currently limited event handlers will work.\n- `onClick`\n- `onMouseOver`\n- `onMouseOut`\n- `onMouseMove`\n- `onMouseDown`\n- `onMouseUp`",
+            "defaultValue": {
+              "value": "undefined"
+            },
+            "parent": {
+              "name": "RichTextareaProps",
+              "fileName": "src/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RichTextareaProps",
+                "fileName": "src/textarea.tsx"
+              }
+            ]
+          },
+          "autoHeight": {
+            "name": "autoHeight",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, textarea height is automatically resized and height of style prop does not work.\nSet `maxHeight` to style prop if you need limit.\nSet `rows` prop to 1 if you need single-line textarea.",
+            "defaultValue": {
+              "value": "undefined"
+            },
+            "parent": {
+              "name": "RichTextareaProps",
+              "fileName": "src/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RichTextareaProps",
+                "fileName": "src/textarea.tsx"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(pos: CaretPosition) => void"
+            },
+            "description": "Called when selection in textarea changes. It gives position of caret at the time, which is useful to position menu.",
+            "defaultValue": {
+              "value": "undefined"
+            },
+            "parent": {
+              "name": "RichTextareaProps",
+              "fileName": "src/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RichTextareaProps",
+                "fileName": "src/textarea.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "\nRender function to create customized view from value.\n\nThis function should return ReactNodes which texts are positioned the same as textarea (see examples for detailed usage).\n\nOn the rendered nodes, currently limited event handlers will work.\n- `onClick`\n- `onMouseOver`\n- `onMouseOut`\n- `onMouseMove`\n- `onMouseDown`\n- `onMouseUp`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Renderer"
+          },
+          "table": {
+            "type": {
+              "summary": "Renderer"
+            }
+          }
+        },
+        "autoHeight": {
+          "name": "autoHeight",
+          "description": "If true, textarea height is automatically resized and height of style prop does not work.\nSet `maxHeight` to style prop if you need limit.\nSet `rows` prop to 1 if you need single-line textarea.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Called when selection in textarea changes. It gives position of caret at the time, which is useful to position menu.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pos: CaretPosition) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pos: CaretPosition) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

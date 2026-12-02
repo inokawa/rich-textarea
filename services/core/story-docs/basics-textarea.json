@@ -1,0 +1,93 @@
+{
+  "components": {
+    "basics-textarea": {
+      "id": "basics-textarea",
+      "name": "RichTextarea",
+      "path": "./stories/basics/Textarea.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "basics-textarea--controlled": {
+          "id": "basics-textarea--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichTextarea\n      style={style}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Controlled = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichTextarea\n      style={style}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--uncontrolled": {
+          "id": "basics-textarea--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => {\n  return (\n    <RichTextarea style={style} defaultValue={\"Lorem ipsum\"}>\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Uncontrolled = () => {\n  return (\n    <RichTextarea style={style} defaultValue={\"Lorem ipsum\"}>\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--style": {
+          "id": "basics-textarea--style",
+          "name": "Style",
+          "snippet": "const Style = () => {\n  const [text, setText] = useState(\n    `This is just a TEXTAREA but bit rich!!!\n12345`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {basicRegex}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Style = () => {\n  const [text, setText] = useState(\n    `This is just a TEXTAREA but bit rich!!!\n12345`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {basicRegex}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--css-highlight": {
+          "id": "basics-textarea--css-highlight",
+          "name": "CSS Highlight",
+          "snippet": "const CSSHighlight = () => {\n  const [text, setText] = useState(\n    `This is just a TEXTAREA but bit rich!!!\n12345`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {cssHighlight}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const CSSHighlight = () => {\n  const [text, setText] = useState(\n    `This is just a TEXTAREA but bit rich!!!\n12345`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {cssHighlight}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--one-line-auto-height": {
+          "id": "basics-textarea--one-line-auto-height",
+          "name": "One Line Auto Height",
+          "snippet": "const OneLineAutoHeight = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichTextarea\n      style={{ width: 600 }}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n      rows={1}\n      autoHeight\n    />\n  );\n};",
+          "template": [
+            "const OneLineAutoHeight = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichTextarea\n      style={{ width: 600 }}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n      rows={1}\n      autoHeight\n    />\n  );\n};"
+          ]
+        },
+        "basics-textarea--rtl": {
+          "id": "basics-textarea--rtl",
+          "name": "Rtl",
+          "snippet": "const Rtl = () => {\n  const [text, setText] = useState(`אחד !\ntwo !\nשְׁלוֹשָׁה !`);\n  return (\n    <RichTextarea\n      style={{ width: \"600px\", height: \"400px\", direction: \"rtl\" }}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => {\n          const El = i % 2 !== 0 ? \"i\" : \"span\";\n          return <El key={i}>{t}</El>;\n        });\n      }}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Rtl = () => {\n  const [text, setText] = useState(`אחד !\ntwo !\nשְׁלוֹשָׁה !`);\n  return (\n    <RichTextarea\n      style={{ width: \"600px\", height: \"400px\", direction: \"rtl\" }}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => {\n          const El = i % 2 !== 0 ? \"i\" : \"span\";\n          return <El key={i}>{t}</El>;\n        });\n      }}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--placeholder": {
+          "id": "basics-textarea--placeholder",
+          "name": "Placeholder",
+          "snippet": "const Placeholder = () => {\n  return (\n    <RichTextarea\n      style={style}\n      defaultValue={\"\"}\n      placeholder=\"Type text here...\"\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Placeholder = () => {\n  return (\n    <RichTextarea\n      style={style}\n      defaultValue={\"\"}\n      placeholder=\"Type text here...\"\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--emoji": {
+          "id": "basics-textarea--emoji",
+          "name": "Emoji",
+          "snippet": "const Emoji = () => {\n  const [text, setText] = useState(\n    `📫🔒🍳📶 💨🌠🐩🐅📀🍆 🎭🕖👆📱 🏮🌁🌍🏂📰🔓 🎻💟🐻👫🍇🌆🔻 🎬🍻🍋🎡💬🌓🐁 🐻🏭🐟👵🎋🐧 👵🎋🐲🍌 🍨🍪🕐🐳 💋💱🔹📁 📴💬📔🐁🌿 🕐🕝🎂🐳💌👃 🎹🌀💣👓👨💳 🎭🕧👖🌰🌽 🐮👾🌻👫🐉. 🍼🎓🐖🌿🍄 🍻🎂🔨👯💋📄🕦 🏆👟💜🎺📡📅🌙 🔠🍧💯🍓📪 🏪🌞🔼👅 🔼💭💐💲🕤📟 🐭📁🎼🔢📃🍅 🕐🎿🍬🐥🐐🎾📒 💛📶🐘🔺 💦👀🐔💔 🍨📤🐥🐃📊🏯🏃 🐕🐋👳🎈👎. 🐛🏂💔🐅🐃🍮🐀 🔷📫🌁👘🐁 👕📖🐂🍪📞 📦🌶🍌💑📗 🌈📜🎽🐈📀 🎃🕣🍯🌝👶 🍌💻💉💠💼 🎁👪🎠🎽🗾 🐡💏💢🌛👻💗💴. 🐺🐗🎅👮💓🎾 👄👦🔰💸 💏🐗🔭📼 🐢👧🍯🍷👋 🎡👖🌍🔽🕗 📰🌺🐦🐾 💋🕃🎭💩 🎣🍱🔔🔳. 📕🕘🔨🐸💖 🕠🌗📋💦 🔛🐄🐶🐽🍶🎇 🍁🏢🏪🐎🐕 🎰📞🐣🍇📂 🏈🏊💃💫🐥🌸 📪🍧💖🎳🍀 🔣🔝🔴🌅🔜👩 🍠🔯💎🏧 🐍💀🔠🐖📷🔖 🌗🕂🐙🎢👀🐯🍆 🏣👾🐚🔕📮💛👄 🍇🌰🎵👑🎬🌁 🔚🏁🎁🐝🍪🍛 🎾👓🐄🎿🕠🔙 🌹👀💧🔛👞.\n\n    🍷🕖🔷📙 🏢🎬🐂💤🐙🍠📐🔉 💑💑👰👔🔢🐾 💽🎽💛📡📭 🎧📘🔏🍁 👤🎲💛🍔🐚🏤🔥 🐕👋👘🌅🐐👴 🕘📭🏈🍁🔉💿 👰📈🔴🌸👨📻 👤🐡🐅👃🏁🎃 🐢🎻🕢🔢🌊🍤🍱 🐞👬💔💸🏀 🗻👿👠🐆💐💞 🔧🎑📂🐪👮🌚 👘📆🌷🐘. 🍜🐊🍇🔏🏥🕝🔫 💩🌓🌔💥 📨🐝🔭🗾🍙 🍞🎶🔘📌🕗📣🌈🍝 📏🎌📧💂🐶 🔯🎀💌🔫👠💺 👯🐭📵🍁 🐫👳🍜🌎 🍛🎱🍓🌎🍦🐔🎨 🔧🍤🎽🌒🍵 🔯🎓💂📩💄👯💏 🍔🍉🍍👋🍼🍏 🍸🍝🎳🍗💖🌁 🎫👿📲🔛📫 👖🌐🍱🌘🔻📘🏈 🔃📶🐢🏮. 🍌📁💈🔣🐑👩 💋👬👖🎋 💽🐈🍮🍰👚 🔓🔗🍋🐡👤🏨🔃🍫 🔔🎺🍍💡 👦🎦🔊🍛 🌃🔭🕧📖👋💦🎤 🕃🗼🌹📔🏩📲 🍋💿📰🌻 📉🔵🐅🍠. 🌳🐲🏡💽 🌎💟🎅🔃🎬🔹 🌆👞🌖📇💣🐡💩 🐂🐓🏥🌵👴 🏃🐴🔺🍑📩 🔣🔨👄🐅🏁 🏄🐎👵📤 🕗🔲👾🌲📒 🐺💉🎦📙💈 🏂🌃🏊📭 📳🎺🍕🔷🐖 🍓🎼💠🌽🏭🎃 🕤🍞💑🕣🌻🔺🍲 📎🐼💨🐎📈 🍳🍎🕜🌱 🌴🐐📕👈.\n    \n    🎱🐱🎭🔠🎃💡 🐬🌹👉🐒🎮🍵 🐌👃🐺💓👽 🍢👙📠👝📝 🍄💈🕀👹🍲🎒 🎳📯🎉🍚🌀🎣 👒🍡🎡📕 🐭💾🔯👙🗻📟 📝🔮📑👉💰🌎 💙🏡👙🍹🏦. 🔸👳🔜💨💝 📔🎍🏦🎬💭🎊 🍲🐰👥👟 🔕🎿🏣💕📔 🕘🔇🎱🏨💍 🔙🌋🏫📛👭🍎💒 👡🎈🎲📋💑 💴🔝🌋📃🎍 🍳🔙💇🍚🔮 🐥💚🕣🐎🔹🍩🎂 👠🗽💁🍁 💽💊🐯🐾 🎺🔥🔤📢🍵👣👓 🔻👃🌈🕡🍚🍱 🎬🔥🍙🔡. 💙🌘🔗📛💉🍮 🔖🏨👼🏊 💴🔗🍓📬🎂 💁💃🌷🕂🕂 🔺🔩💦🍤🌻🔆 🐐🎸💝🍓 🎆🔬🌶📧🐘 🐇🔝🔗🍕 🏮🌠📺🍸 🎡👴🔇💥👓 🎻👥💴🍖🏭💈 🐺📡🎋💨🍚👖 🎸🐌🌚🔷💢💁 💛📈👴🐅🔗.\n    \n    💕🎫🌝💢👾 🎌🕤🎧🐴📼 🍀📊🐡🌼🌀📳 🎰🐝🎤🍝👇🌄 💪🏀🍸🔁🐗🌖🍮 📎🍓🔴🐄🕡🔛🕕 🎱📏🐾🍇🔕 💧🍙🔂🎡 🕛💒👿🎼🔀 💛👦🌍📒📍🌄 👓🐽🏬🕦🔶 🍜📰🎋🍅🍝💜💫💈 🎨🌁🍗🎊🌳🐡📶 🎵🏠💚🗽🌉 🐕📱🕦📑 💩👤🕖🔖. 📍👋💁🌆🌜 🕔🐺🕀🔭 🌄🌆🏰💚📅📹🔀 🐰💴🕢🔎💹🎋 👥🔑🔯👗 🐶🎺📐💜🌂 🔲👦📬🍧🎶🍵 🐤🍢🐔🎩 🔂🐕💦🎤🍒🐣🔣 📙🔩📘💋🍧👺. 🕑💿🔫📶 🔮💏👀🎿📺📼💋 🐞👤📲🎆🏦🐪 💗🐸🏯🔳🍨 🕣🐀🗼🐂🐳 🍄🍮🍈📚🐄🎷🐄🍡 🍲🔕🔄💜🍉 🏆🍚🔠📠🍹👧. 🏧💻🕣👔👪 🌴📷💽🔼📃💼💲 📺🍪🍠👋🍶🍇 💭👡🍋🌏 💂🐁🍍🐶🎤💠🕟 🕚🌖🐺🔽🐟 🕃💏🐋🔟 🔼🎹🍤🍗🎽📷📚 🔜🌕📫💯 🐾🎻📶🎼🍐 💑👭👊🐖.🎇 🌲🎡🍉📕📥🎎🌒 🌈👂🐩💂🏯💠🍮 💵🔊🌻🕖🌽 📶💮💠🕜 🐟💃🐩🍚 🔪🐼🍺🐧🍆🏧. 💚🐗🍨🍼💙 💗🕜🐂💏 📀🎂🎿🔃👚🏦🐠 👃🍘📐📐🎲 💹🍨🎠🍤🐷 📊👔🕑🕂📍🐦 🍸🍦🕂💦🕜📪📤 🔑🎋👐🌅🌛 🐥📌🏯👮🐃🐟 👼🍙🎑👯🌁💅👝 👦🔥🌶👩🎀 🕠📲📤📆 💀🌉🔽🌗💚🔌. 📀🕀🐝👀📣 💄🍴🐱💶🍣 💴💗💠👜 🐖👖🐳👲🌟 🔢🎴👹🎅🌟🔞 🎭🏩🕓🔪 💶🎮🎧📳💁🐠 💥🎢👙👊🐑📺🌳 🎀🔶🐪🔛. 📼🎣🔼🍩🎥 🌂🌙📚📲🔩🏆 🎓📤🎡🌠 🔚🌌🔗🔠 🎧🎃🌞🐆🔈 🎅🎁🍢💁 📐🐓🐎🐵 🏆📡🕘📊👢 🌛💗🔂🌑🕝👛🍜 💳🎺📩🎫🎀🐅🍵 🏩🔕🏢🍁👘.`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {emojiRegex}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Emoji = () => {\n  const [text, setText] = useState(\n    `📫🔒🍳📶 💨🌠🐩🐅📀🍆 🎭🕖👆📱 🏮🌁🌍🏂📰🔓 🎻💟🐻👫🍇🌆🔻 🎬🍻🍋🎡💬🌓🐁 🐻🏭🐟👵🎋🐧 👵🎋🐲🍌 🍨🍪🕐🐳 💋💱🔹📁 📴💬📔🐁🌿 🕐🕝🎂🐳💌👃 🎹🌀💣👓👨💳 🎭🕧👖🌰🌽 🐮👾🌻👫🐉. 🍼🎓🐖🌿🍄 🍻🎂🔨👯💋📄🕦 🏆👟💜🎺📡📅🌙 🔠🍧💯🍓📪 🏪🌞🔼👅 🔼💭💐💲🕤📟 🐭📁🎼🔢📃🍅 🕐🎿🍬🐥🐐🎾📒 💛📶🐘🔺 💦👀🐔💔 🍨📤🐥🐃📊🏯🏃 🐕🐋👳🎈👎. 🐛🏂💔🐅🐃🍮🐀 🔷📫🌁👘🐁 👕📖🐂🍪📞 📦🌶🍌💑📗 🌈📜🎽🐈📀 🎃🕣🍯🌝👶 🍌💻💉💠💼 🎁👪🎠🎽🗾 🐡💏💢🌛👻💗💴. 🐺🐗🎅👮💓🎾 👄👦🔰💸 💏🐗🔭📼 🐢👧🍯🍷👋 🎡👖🌍🔽🕗 📰🌺🐦🐾 💋🕃🎭💩 🎣🍱🔔🔳. 📕🕘🔨🐸💖 🕠🌗📋💦 🔛🐄🐶🐽🍶🎇 🍁🏢🏪🐎🐕 🎰📞🐣🍇📂 🏈🏊💃💫🐥🌸 📪🍧💖🎳🍀 🔣🔝🔴🌅🔜👩 🍠🔯💎🏧 🐍💀🔠🐖📷🔖 🌗🕂🐙🎢👀🐯🍆 🏣👾🐚🔕📮💛👄 🍇🌰🎵👑🎬🌁 🔚🏁🎁🐝🍪🍛 🎾👓🐄🎿🕠🔙 🌹👀💧🔛👞.\n\n    🍷🕖🔷📙 🏢🎬🐂💤🐙🍠📐🔉 💑💑👰👔🔢🐾 💽🎽💛📡📭 🎧📘🔏🍁 👤🎲💛🍔🐚🏤🔥 🐕👋👘🌅🐐👴 🕘📭🏈🍁🔉💿 👰📈🔴🌸👨📻 👤🐡🐅👃🏁🎃 🐢🎻🕢🔢🌊🍤🍱 🐞👬💔💸🏀 🗻👿👠🐆💐💞 🔧🎑📂🐪👮🌚 👘📆🌷🐘. 🍜🐊🍇🔏🏥🕝🔫 💩🌓🌔💥 📨🐝🔭🗾🍙 🍞🎶🔘📌🕗📣🌈🍝 📏🎌📧💂🐶 🔯🎀💌🔫👠💺 👯🐭📵🍁 🐫👳🍜🌎 🍛🎱🍓🌎🍦🐔🎨 🔧🍤🎽🌒🍵 🔯🎓💂📩💄👯💏 🍔🍉🍍👋🍼🍏 🍸🍝🎳🍗💖🌁 🎫👿📲🔛📫 👖🌐🍱🌘🔻📘🏈 🔃📶🐢🏮. 🍌📁💈🔣🐑👩 💋👬👖🎋 💽🐈🍮🍰👚 🔓🔗🍋🐡👤🏨🔃🍫 🔔🎺🍍💡 👦🎦🔊🍛 🌃🔭🕧📖👋💦🎤 🕃🗼🌹📔🏩📲 🍋💿📰🌻 📉🔵🐅🍠. 🌳🐲🏡💽 🌎💟🎅🔃🎬🔹 🌆👞🌖📇💣🐡💩 🐂🐓🏥🌵👴 🏃🐴🔺🍑📩 🔣🔨👄🐅🏁 🏄🐎👵📤 🕗🔲👾🌲📒 🐺💉🎦📙💈 🏂🌃🏊📭 📳🎺🍕🔷🐖 🍓🎼💠🌽🏭🎃 🕤🍞💑🕣🌻🔺🍲 📎🐼💨🐎📈 🍳🍎🕜🌱 🌴🐐📕👈.\n    \n    🎱🐱🎭🔠🎃💡 🐬🌹👉🐒🎮🍵 🐌👃🐺💓👽 🍢👙📠👝📝 🍄💈🕀👹🍲🎒 🎳📯🎉🍚🌀🎣 👒🍡🎡📕 🐭💾🔯👙🗻📟 📝🔮📑👉💰🌎 💙🏡👙🍹🏦. 🔸👳🔜💨💝 📔🎍🏦🎬💭🎊 🍲🐰👥👟 🔕🎿🏣💕📔 🕘🔇🎱🏨💍 🔙🌋🏫📛👭🍎💒 👡🎈🎲📋💑 💴🔝🌋📃🎍 🍳🔙💇🍚🔮 🐥💚🕣🐎🔹🍩🎂 👠🗽💁🍁 💽💊🐯🐾 🎺🔥🔤📢🍵👣👓 🔻👃🌈🕡🍚🍱 🎬🔥🍙🔡. 💙🌘🔗📛💉🍮 🔖🏨👼🏊 💴🔗🍓📬🎂 💁💃🌷🕂🕂 🔺🔩💦🍤🌻🔆 🐐🎸💝🍓 🎆🔬🌶📧🐘 🐇🔝🔗🍕 🏮🌠📺🍸 🎡👴🔇💥👓 🎻👥💴🍖🏭💈 🐺📡🎋💨🍚👖 🎸🐌🌚🔷💢💁 💛📈👴🐅🔗.\n    \n    💕🎫🌝💢👾 🎌🕤🎧🐴📼 🍀📊🐡🌼🌀📳 🎰🐝🎤🍝👇🌄 💪🏀🍸🔁🐗🌖🍮 📎🍓🔴🐄🕡🔛🕕 🎱📏🐾🍇🔕 💧🍙🔂🎡 🕛💒👿🎼🔀 💛👦🌍📒📍🌄 👓🐽🏬🕦🔶 🍜📰🎋🍅🍝💜💫💈 🎨🌁🍗🎊🌳🐡📶 🎵🏠💚🗽🌉 🐕📱🕦📑 💩👤🕖🔖. 📍👋💁🌆🌜 🕔🐺🕀🔭 🌄🌆🏰💚📅📹🔀 🐰💴🕢🔎💹🎋 👥🔑🔯👗 🐶🎺📐💜🌂 🔲👦📬🍧🎶🍵 🐤🍢🐔🎩 🔂🐕💦🎤🍒🐣🔣 📙🔩📘💋🍧👺. 🕑💿🔫📶 🔮💏👀🎿📺📼💋 🐞👤📲🎆🏦🐪 💗🐸🏯🔳🍨 🕣🐀🗼🐂🐳 🍄🍮🍈📚🐄🎷🐄🍡 🍲🔕🔄💜🍉 🏆🍚🔠📠🍹👧. 🏧💻🕣👔👪 🌴📷💽🔼📃💼💲 📺🍪🍠👋🍶🍇 💭👡🍋🌏 💂🐁🍍🐶🎤💠🕟 🕚🌖🐺🔽🐟 🕃💏🐋🔟 🔼🎹🍤🍗🎽📷📚 🔜🌕📫💯 🐾🎻📶🎼🍐 💑👭👊🐖.🎇 🌲🎡🍉📕📥🎎🌒 🌈👂🐩💂🏯💠🍮 💵🔊🌻🕖🌽 📶💮💠🕜 🐟💃🐩🍚 🔪🐼🍺🐧🍆🏧. 💚🐗🍨🍼💙 💗🕜🐂💏 📀🎂🎿🔃👚🏦🐠 👃🍘📐📐🎲 💹🍨🎠🍤🐷 📊👔🕑🕂📍🐦 🍸🍦🕂💦🕜📪📤 🔑🎋👐🌅🌛 🐥📌🏯👮🐃🐟 👼🍙🎑👯🌁💅👝 👦🔥🌶👩🎀 🕠📲📤📆 💀🌉🔽🌗💚🔌. 📀🕀🐝👀📣 💄🍴🐱💶🍣 💴💗💠👜 🐖👖🐳👲🌟 🔢🎴👹🎅🌟🔞 🎭🏩🕓🔪 💶🎮🎧📳💁🐠 💥🎢👙👊🐑📺🌳 🎀🔶🐪🔛. 📼🎣🔼🍩🎥 🌂🌙📚📲🔩🏆 🎓📤🎡🌠 🔚🌌🔗🔠 🎧🎃🌞🐆🔈 🎅🎁🍢💁 📐🐓🐎🐵 🏆📡🕘📊👢 🌛💗🔂🌑🕝👛🍜 💳🎺📩🎫🎀🐅🍵 🏩🔕🏢🍁👘.`,\n  );\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {emojiRegex}\n    </RichTextarea>\n  );\n};"
+          ]
+        },
+        "basics-textarea--search": {
+          "id": "basics-textarea--search",
+          "name": "Search",
+          "snippet": "const Search = () => {\n  const [text, setText] = useState(LOREM);\n  const [searchText, setSearchText] = useState(\"dolor\");\n  return (\n    <div>\n      <div>\n        <label htmlFor=\"search\">input search word: </label>\n        <input\n          name=\"search\"\n          value={searchText}\n          onChange={(e) => setSearchText(e.target.value)}\n        />\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={useCallback((e) => setText(e.target.value), [])}\n        value={text}\n      >\n        {searchText\n          ? createRegexRenderer([\n              [\n                new RegExp(\n                  searchText.replace(/[.*+?^${}()|[\\]\\\\]/g, \"\\\\$&\"),\n                  \"ig\",\n                ),\n                { borderRadius: \"3px\", backgroundColor: \"yellow\" },\n              ],\n            ])\n          : undefined}\n      </RichTextarea>\n    </div>\n  );\n};",
+          "template": [
+            "const Search = () => {\n  const [text, setText] = useState(LOREM);\n  const [searchText, setSearchText] = useState(\"dolor\");\n  return (\n    <div>\n      <div>\n        <label htmlFor=\"search\">input search word: </label>\n        <input\n          name=\"search\"\n          value={searchText}\n          onChange={(e) => setSearchText(e.target.value)}\n        />\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={useCallback((e) => setText(e.target.value), [])}\n        value={text}\n      >\n        {searchText\n          ? createRegexRenderer([\n              [\n                new RegExp(\n                  searchText.replace(/[.*+?^${}()|[\\]\\\\]/g, \"\\\\$&\"),\n                  \"ig\",\n                ),\n                { borderRadius: \"3px\", backgroundColor: \"yellow\" },\n              ],\n            ])\n          : undefined}\n      </RichTextarea>\n    </div>\n  );\n};"
+          ]
+        },
+        "basics-textarea--many": {
+          "id": "basics-textarea--many",
+          "name": "Many",
+          "snippet": "const Many = () => {\n  const [text, setText] = useState(LOREM);\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {manyRegex}\n    </RichTextarea>\n  );\n};",
+          "template": [
+            "const Many = () => {\n  const [text, setText] = useState(LOREM);\n  return (\n    <RichTextarea\n      style={style}\n      onChange={useCallback((e) => setText(e.target.value), [])}\n      value={text}\n    >\n      {manyRegex}\n    </RichTextarea>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

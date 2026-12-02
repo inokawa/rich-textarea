@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-url": {
+      "id": "examples-url",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Url.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-url--url": {
+          "id": "examples-url--url",
+          "name": "Url",
+          "snippet": "const Url = () => {\n  const [text, setText] = useState(\n    `Click this url https://github.com/inokawa/rich-textarea !\\n\\n`\n  );\n\n  return (\n    <div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {regexRenderer}\n      </RichTextarea>\n    </div>\n  );\n};",
+          "template": [
+            "const Url = () => {\n  const [text, setText] = useState(\n    `Click this url https://github.com/inokawa/rich-textarea !\\n\\n`\n  );\n\n  return (\n    <div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {regexRenderer}\n      </RichTextarea>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-kuromoji": {
+      "id": "examples-kuromoji",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Kuromoji.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-kuromoji--kuromoji": {
+          "id": "examples-kuromoji--kuromoji",
+          "name": "Kuromoji",
+          "snippet": "const Kuromoji = () => {\n  const [text, setText] = useState(\n    \"すもももももももものうち。\\n\\n吾輩 （ わがはい ） は猫である。名前はまだ無い。\\n\\nあのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら、うつくしい森で飾られたモリーオ市、郊外のぎらぎらひかる草の波。\\n\\n山路を登りながら、こう考えた。智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ。とかくに人の世は住みにくい。住みにくさが高じると、安い所へ引き越したくなる。どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る。\"\n  );\n  const [tokenizer, setTokenizer] = useState<Tokenizer | null>(null);\n\n  useEffect(() => {\n    (async () => {\n      const tokenizer = await getTokenizer();\n      setTokenizer(tokenizer);\n    })();\n  }, []);\n\n  return (\n    <div style={{ marginTop: 16 }}>\n      {!tokenizer && <div>{\"Loading dictionaries\"}</div>}\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => {\n          if (!tokenizer) return v;\n          const tokens = tokenizer.tokenizeForSentence(text);\n          return tokens.map((token) => {\n            return (\n              <Mark key={token.word_position} token={token}>\n                {token.surface_form}\n              </Mark>\n            );\n          });\n        }}\n      </RichTextarea>\n    </div>\n  );\n};",
+          "template": [
+            "const Kuromoji = () => {\n  const [text, setText] = useState(\n    \"すもももももももものうち。\\n\\n吾輩 （ わがはい ） は猫である。名前はまだ無い。\\n\\nあのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら、うつくしい森で飾られたモリーオ市、郊外のぎらぎらひかる草の波。\\n\\n山路を登りながら、こう考えた。智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ。とかくに人の世は住みにくい。住みにくさが高じると、安い所へ引き越したくなる。どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る。\"\n  );\n  const [tokenizer, setTokenizer] = useState<Tokenizer | null>(null);\n\n  useEffect(() => {\n    (async () => {\n      const tokenizer = await getTokenizer();\n      setTokenizer(tokenizer);\n    })();\n  }, []);\n\n  return (\n    <div style={{ marginTop: 16 }}>\n      {!tokenizer && <div>{\"Loading dictionaries\"}</div>}\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => {\n          if (!tokenizer) return v;\n          const tokens = tokenizer.tokenizeForSentence(text);\n          return tokens.map((token) => {\n            return (\n              <Mark key={token.word_position} token={token}>\n                {token.surface_form}\n              </Mark>\n            );\n          });\n        }}\n      </RichTextarea>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

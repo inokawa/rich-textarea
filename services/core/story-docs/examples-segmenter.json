@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-segmenter": {
+      "id": "examples-segmenter",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Segmenter.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-segmenter--segmenter": {
+          "id": "examples-segmenter--segmenter",
+          "name": "Segmenter",
+          "snippet": "const Segmenter = () => {\n  type Granularity = \"grapheme\" | \"word\" | \"sentence\";\n  const [text, setText] = useState(\n    \"すもももももももものうち。\\n\\n吾輩 （ わがはい ） は猫である。名前はまだ無い。\"\n  );\n  const [locale, setLocale] = useState(\"ja\");\n  const [granularity, setGranularity] = useState<Granularity>(\"word\");\n\n  const hasSegmenter = !!Intl?.Segmenter;\n  return (\n    <div>\n      {!hasSegmenter && (\n        <div>{\"Intl.Segmenter is not supported in this browser.\"}</div>\n      )}\n      <div>\n        <input value={locale} onChange={(e) => setLocale(e.target.value)} />\n        <select\n          value={granularity}\n          onChange={(e) => setGranularity(e.target.value as Granularity)}\n        >\n          <option value={\"grapheme\"}>grapheme</option>\n          <option value={\"word\"}>word</option>\n          <option value={\"sentence\"}>sentence</option>\n        </select>\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => {\n          if (!hasSegmenter) return v;\n\n          try {\n            const segmenter = new Intl.Segmenter(locale, {\n              granularity,\n            });\n            const tokens = segmenter.segment(v);\n            const nodes: React.ReactElement[] = [];\n            for (const { segment, index, isWordLike } of tokens) {\n              nodes.push(\n                <span\n                  key={index}\n                  style={{\n                    background: isWordLike ? \"palegreen\" : undefined,\n                    outline: \"solid 1px green\",\n                  }}\n                >\n                  {segment}\n                </span>\n              );\n            }\n            return nodes;\n          } catch (e) {\n            return v;\n          }\n        }}\n      </RichTextarea>\n    </div>\n  );\n};",
+          "template": [
+            "const Segmenter = () => {\n  type Granularity = \"grapheme\" | \"word\" | \"sentence\";\n  const [text, setText] = useState(\n    \"すもももももももものうち。\\n\\n吾輩 （ わがはい ） は猫である。名前はまだ無い。\"\n  );\n  const [locale, setLocale] = useState(\"ja\");\n  const [granularity, setGranularity] = useState<Granularity>(\"word\");\n\n  const hasSegmenter = !!Intl?.Segmenter;\n  return (\n    <div>\n      {!hasSegmenter && (\n        <div>{\"Intl.Segmenter is not supported in this browser.\"}</div>\n      )}\n      <div>\n        <input value={locale} onChange={(e) => setLocale(e.target.value)} />\n        <select\n          value={granularity}\n          onChange={(e) => setGranularity(e.target.value as Granularity)}\n        >\n          <option value={\"grapheme\"}>grapheme</option>\n          <option value={\"word\"}>word</option>\n          <option value={\"sentence\"}>sentence</option>\n        </select>\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => {\n          if (!hasSegmenter) return v;\n\n          try {\n            const segmenter = new Intl.Segmenter(locale, {\n              granularity,\n            });\n            const tokens = segmenter.segment(v);\n            const nodes: React.ReactElement[] = [];\n            for (const { segment, index, isWordLike } of tokens) {\n              nodes.push(\n                <span\n                  key={index}\n                  style={{\n                    background: isWordLike ? \"palegreen\" : undefined,\n                    outline: \"solid 1px green\",\n                  }}\n                >\n                  {segment}\n                </span>\n              );\n            }\n            return nodes;\n          } catch (e) {\n            return v;\n          }\n        }}\n      </RichTextarea>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-highlight": {
+      "id": "examples-highlight",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Highlight.stories.tsx",
+      "import": "import Highlighter from 'react-highlight-words';\nimport { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-highlight--highlight": {
+          "id": "examples-highlight--highlight",
+          "name": "Highlight",
+          "snippet": "const Highlight = () => {\n  const [text, setText] = useState(LOREM);\n  const [searchText, setSearchText] = useState(\"dolor\");\n  return (\n    <div>\n      <div>\n        <label htmlFor=\"search\">input search word: </label>\n        <input\n          name=\"search\"\n          value={searchText}\n          onChange={(e) => setSearchText(e.target.value)}\n        />\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => (\n          <Highlighter\n            searchWords={searchText.split(\" \")}\n            autoEscape={true}\n            textToHighlight={v}\n          />\n        )}\n      </RichTextarea>\n    </div>\n  );\n};",
+          "template": [
+            "const Highlight = () => {\n  const [text, setText] = useState(LOREM);\n  const [searchText, setSearchText] = useState(\"dolor\");\n  return (\n    <div>\n      <div>\n        <label htmlFor=\"search\">input search word: </label>\n        <input\n          name=\"search\"\n          value={searchText}\n          onChange={(e) => setSearchText(e.target.value)}\n        />\n      </div>\n      <RichTextarea\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n      >\n        {(v) => (\n          <Highlighter\n            searchWords={searchText.split(\" \")}\n            autoEscape={true}\n            textToHighlight={v}\n          />\n        )}\n      </RichTextarea>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

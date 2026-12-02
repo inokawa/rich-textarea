@@ -1,0 +1,196 @@
+{
+  "v": 1,
+  "components": {
+    "basics-textarea": {
+      "id": "basics-textarea",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/basics-textarea.json#/components/basics-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/basics-textarea.json#/components/basics-textarea"
+      }
+    },
+    "basics-input": {
+      "id": "basics-input",
+      "name": "RichInput",
+      "description": "Input component with some extra props. See {@link RichInputProps} and {@link RichInputHandle}.\n\n**NOTE: This component is experimental one so it may have some bugs.**",
+      "docgen": {
+        "$ref": "../services/core/docgen/basics-input.json#/components/basics-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/basics-input.json#/components/basics-input"
+      }
+    },
+    "examples-combobox": {
+      "id": "examples-combobox",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-combobox.json#/components/examples-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-combobox.json#/components/examples-combobox"
+      }
+    },
+    "examples-diff": {
+      "id": "examples-diff",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-diff.json#/components/examples-diff"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-diff.json#/components/examples-diff"
+      }
+    },
+    "examples-emoji": {
+      "id": "examples-emoji",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-emoji.json#/components/examples-emoji"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-emoji.json#/components/examples-emoji"
+      }
+    },
+    "examples-highlight": {
+      "id": "examples-highlight",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-highlight.json#/components/examples-highlight"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-highlight.json#/components/examples-highlight"
+      }
+    },
+    "examples-kuromoji": {
+      "id": "examples-kuromoji",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-kuromoji.json#/components/examples-kuromoji"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-kuromoji.json#/components/examples-kuromoji"
+      }
+    },
+    "examples-mention": {
+      "id": "examples-mention",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-mention.json#/components/examples-mention"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-mention.json#/components/examples-mention"
+      }
+    },
+    "examples-prism": {
+      "id": "examples-prism",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-prism.json#/components/examples-prism"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-prism.json#/components/examples-prism"
+      }
+    },
+    "examples-segmenter": {
+      "id": "examples-segmenter",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-segmenter.json#/components/examples-segmenter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-segmenter.json#/components/examples-segmenter"
+      }
+    },
+    "examples-tagging": {
+      "id": "examples-tagging",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-tagging.json#/components/examples-tagging"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-tagging.json#/components/examples-tagging"
+      }
+    },
+    "examples-textlint": {
+      "id": "examples-textlint",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-textlint.json#/components/examples-textlint"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-textlint.json#/components/examples-textlint"
+      }
+    },
+    "examples-toolbar": {
+      "id": "examples-toolbar",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-toolbar.json#/components/examples-toolbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-toolbar.json#/components/examples-toolbar"
+      }
+    },
+    "examples-url": {
+      "id": "examples-url",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/examples-url.json#/components/examples-url"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/examples-url.json#/components/examples-url"
+      }
+    },
+    "form-libraries-with-formik": {
+      "id": "form-libraries-with-formik",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-libraries-with-formik.json#/components/form-libraries-with-formik"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-libraries-with-formik.json#/components/form-libraries-with-formik"
+      }
+    },
+    "form-libraries-with-react-hook-form": {
+      "id": "form-libraries-with-react-hook-form",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-libraries-with-react-hook-form.json#/components/form-libraries-with-react-hook-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-libraries-with-react-hook-form.json#/components/form-libraries-with-react-hook-form"
+      }
+    },
+    "form-libraries-with-tanstack-form": {
+      "id": "form-libraries-with-tanstack-form",
+      "name": "RichTextarea",
+      "description": "Textarea component with some extra props. See {@link RichTextareaProps} and {@link RichTextareaHandle}.",
+      "docgen": {
+        "$ref": "../services/core/docgen/form-libraries-with-tanstack-form.json#/components/form-libraries-with-tanstack-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/form-libraries-with-tanstack-form.json#/components/form-libraries-with-tanstack-form"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

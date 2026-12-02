@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-libraries-with-formik": {
+      "id": "form-libraries-with-formik",
+      "name": "RichTextarea",
+      "path": "./stories/form-libraries/With Formik.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "form-libraries-with-formik--default": {
+          "id": "form-libraries-with-formik--default",
+          "name": "With Formik",
+          "snippet": "const Default = () => {\n  const formik = useFormik({\n    initialValues: { text: \"Hello formik\" },\n    onSubmit: (data) => alert(JSON.stringify(data)),\n    validate(values) {\n      if (!values.text) {\n        return { text: \"This field is required\" };\n      }\n      if (!values.text.toLowerCase().includes(\"formik\")) {\n        return { text: \"Text must include formik\" };\n      }\n    },\n  });\n  return (\n    <form onSubmit={formik.handleSubmit}>\n      <RichTextarea\n        style={style}\n        name=\"text\"\n        value={formik.values.text}\n        onChange={formik.handleChange}\n      >\n        {(v) => {\n          return v.split(\"\").map((t, i) => (\n            <span\n              key={i}\n              style={{\n                color: \"formik\".includes(t.toLowerCase())\n                  ? \"blue\"\n                  : undefined,\n              }}\n            >\n              {t}\n            </span>\n          ));\n        }}\n      </RichTextarea>\n      {formik.errors.text && (\n        <span style={{ color: \"red\" }}>{formik.errors.text}</span>\n      )}\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  const formik = useFormik({\n    initialValues: { text: \"Hello formik\" },\n    onSubmit: (data) => alert(JSON.stringify(data)),\n    validate(values) {\n      if (!values.text) {\n        return { text: \"This field is required\" };\n      }\n      if (!values.text.toLowerCase().includes(\"formik\")) {\n        return { text: \"Text must include formik\" };\n      }\n    },\n  });\n  return (\n    <form onSubmit={formik.handleSubmit}>\n      <RichTextarea\n        style={style}\n        name=\"text\"\n        value={formik.values.text}\n        onChange={formik.handleChange}\n      >\n        {(v) => {\n          return v.split(\"\").map((t, i) => (\n            <span\n              key={i}\n              style={{\n                color: \"formik\".includes(t.toLowerCase())\n                  ? \"blue\"\n                  : undefined,\n              }}\n            >\n              {t}\n            </span>\n          ));\n        }}\n      </RichTextarea>\n      {formik.errors.text && (\n        <span style={{ color: \"red\" }}>{formik.errors.text}</span>\n      )}\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

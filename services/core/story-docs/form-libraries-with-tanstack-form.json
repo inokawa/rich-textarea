@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-libraries-with-tanstack-form": {
+      "id": "form-libraries-with-tanstack-form",
+      "name": "RichTextarea",
+      "path": "./stories/form-libraries/With Tanstack Form.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "form-libraries-with-tanstack-form--default": {
+          "id": "form-libraries-with-tanstack-form--default",
+          "name": "With Tanstack Form",
+          "snippet": "const Default = () => {\n  const form = useForm({\n    defaultValues: { text: \"Hello tanstack\" },\n    onSubmit: (data) => alert(JSON.stringify(data.value)),\n  });\n  return (\n    <form\n      onSubmit={(e) => {\n        e.preventDefault();\n        e.stopPropagation();\n        form.handleSubmit();\n      }}\n    >\n      <form.Field\n        name=\"text\"\n        validators={{\n          onChange: ({ value }) => {\n            if (!value) {\n              return \"This field is required\";\n            }\n            if (!value.toLowerCase().includes(\"tanstack\")) {\n              return \"Text must include tanstack\";\n            }\n          },\n        }}\n      >\n        {(field) => (\n          <>\n            <RichTextarea\n              style={style}\n              name={field.name}\n              value={field.state.value}\n              onChange={(e) => field.handleChange(e.target.value)}\n              onBlur={field.handleBlur}\n            >\n              {(v) => {\n                return v.split(\"\").map((t, i) => (\n                  <span\n                    key={i}\n                    style={{\n                      color: \"tanstack\".includes(t.toLowerCase())\n                        ? \"tan\"\n                        : undefined,\n                    }}\n                  >\n                    {t}\n                  </span>\n                ));\n              }}\n            </RichTextarea>\n            {field.state.meta.errors && (\n              <span style={{ color: \"red\" }}>\n                {field.state.meta.errors.join(\", \")}\n              </span>\n            )}\n          </>\n        )}\n      </form.Field>\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  const form = useForm({\n    defaultValues: { text: \"Hello tanstack\" },\n    onSubmit: (data) => alert(JSON.stringify(data.value)),\n  });\n  return (\n    <form\n      onSubmit={(e) => {\n        e.preventDefault();\n        e.stopPropagation();\n        form.handleSubmit();\n      }}\n    >\n      <form.Field\n        name=\"text\"\n        validators={{\n          onChange: ({ value }) => {\n            if (!value) {\n              return \"This field is required\";\n            }\n            if (!value.toLowerCase().includes(\"tanstack\")) {\n              return \"Text must include tanstack\";\n            }\n          },\n        }}\n      >\n        {(field) => (\n          <>\n            <RichTextarea\n              style={style}\n              name={field.name}\n              value={field.state.value}\n              onChange={(e) => field.handleChange(e.target.value)}\n              onBlur={field.handleBlur}\n            >\n              {(v) => {\n                return v.split(\"\").map((t, i) => (\n                  <span\n                    key={i}\n                    style={{\n                      color: \"tanstack\".includes(t.toLowerCase())\n                        ? \"tan\"\n                        : undefined,\n                    }}\n                  >\n                    {t}\n                  </span>\n                ));\n              }}\n            </RichTextarea>\n            {field.state.meta.errors && (\n              <span style={{ color: \"red\" }}>\n                {field.state.meta.errors.join(\", \")}\n              </span>\n            )}\n          </>\n        )}\n      </form.Field>\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

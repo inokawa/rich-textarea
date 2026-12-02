@@ -1,0 +1,21 @@
+{
+  "components": {
+    "form-libraries-with-react-hook-form": {
+      "id": "form-libraries-with-react-hook-form",
+      "name": "RichTextarea",
+      "path": "./stories/form-libraries/With React Hook Form.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "form-libraries-with-react-hook-form--default": {
+          "id": "form-libraries-with-react-hook-form--default",
+          "name": "With React Hook Form",
+          "snippet": "const Default = () => {\n  const {\n    handleSubmit,\n    register,\n    formState: { errors },\n  } = useForm();\n\n  return (\n    <form onSubmit={handleSubmit((data) => alert(JSON.stringify(data)))}>\n      <RichTextarea\n        {...register(\"text\", {\n          required: true,\n          validate: (v) => v.toLowerCase().includes(\"hook\"),\n        })}\n        defaultValue=\"Hello react-hook-form\"\n        style={style}\n      >\n        {(v) => {\n          return v.split(\"\").map((t, i) => (\n            <span\n              key={i}\n              style={{\n                color: \"hook\".includes(t.toLowerCase())\n                  ? \"violet\"\n                  : undefined,\n              }}\n            >\n              {t}\n            </span>\n          ));\n        }}\n      </RichTextarea>\n      {errors.text?.type === \"required\" && (\n        <span style={{ color: \"red\" }}>This field is required</span>\n      )}\n      {errors.text?.type === \"validate\" && (\n        <span style={{ color: \"red\" }}>Text must include hook</span>\n      )}\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  const {\n    handleSubmit,\n    register,\n    formState: { errors },\n  } = useForm();\n\n  return (\n    <form onSubmit={handleSubmit((data) => alert(JSON.stringify(data)))}>\n      <RichTextarea\n        {...register(\"text\", {\n          required: true,\n          validate: (v) => v.toLowerCase().includes(\"hook\"),\n        })}\n        defaultValue=\"Hello react-hook-form\"\n        style={style}\n      >\n        {(v) => {\n          return v.split(\"\").map((t, i) => (\n            <span\n              key={i}\n              style={{\n                color: \"hook\".includes(t.toLowerCase())\n                  ? \"violet\"\n                  : undefined,\n              }}\n            >\n              {t}\n            </span>\n          ));\n        }}\n      </RichTextarea>\n      {errors.text?.type === \"required\" && (\n        <span style={{ color: \"red\" }}>This field is required</span>\n      )}\n      {errors.text?.type === \"validate\" && (\n        <span style={{ color: \"red\" }}>Text must include hook</span>\n      )}\n      <button type=\"submit\">submit</button>\n    </form>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "examples-combobox": {
+      "id": "examples-combobox",
+      "name": "RichTextarea",
+      "path": "./stories/examples/Combobox.stories.tsx",
+      "import": "import { RichTextarea } from 'rich-textarea';",
+      "stories": {
+        "examples-combobox--combobox": {
+          "id": "examples-combobox--combobox",
+          "name": "Combobox",
+          "snippet": "const Combobox = () => {\n  const ref = useRef<RichTextareaHandle>(null);\n\n  const [text, setText] = useState(\"\");\n\n  const [index, setIndex] = useState<number>(-1);\n\n  const [focused, setFocused] = useState(false);\n\n  const filtered = useMemo(\n    () =>\n      CHARACTERS.filter((c) =>\n        c.toLowerCase().startsWith(text.toLowerCase())\n      ),\n    [text]\n  );\n\n  const complete = (i: number) => {\n    setText(filtered[i]);\n    setIndex(-1);\n    ref.current?.blur();\n  };\n\n  return (\n    <div style={{ position: \"relative\", padding: 0 }}>\n      <RichTextarea\n        ref={ref}\n        rows={1}\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n        placeholder=\"Please select...\"\n        onFocus={() => setFocused(true)}\n        onBlur={() => setFocused(false)}\n        onKeyDown={(e) => {\n          if (!filtered.length) return;\n          switch (e.code) {\n            case \"ArrowUp\":\n              e.preventDefault();\n              const nextIndex =\n                index === -1 ? filtered.length - 1 : index - 1;\n              setIndex(nextIndex);\n              break;\n            case \"ArrowDown\":\n              e.preventDefault();\n              const prevIndex = index >= filtered.length - 1 ? -1 : index + 1;\n              setIndex(prevIndex);\n              break;\n            case \"Enter\":\n              e.preventDefault();\n            case \"Space\":\n              if (index === -1) break;\n              complete(index);\n              break;\n            case \"Escape\":\n              e.preventDefault();\n              setIndex(-1);\n              break;\n            default:\n              break;\n          }\n        }}\n      />\n      {focused && !!filtered.length && (\n        <Menu index={index} items={filtered} onSelect={complete} />\n      )}\n    </div>\n  );\n};",
+          "template": [
+            "const Combobox = () => {\n  const ref = useRef<RichTextareaHandle>(null);\n\n  const [text, setText] = useState(\"\");\n\n  const [index, setIndex] = useState<number>(-1);\n\n  const [focused, setFocused] = useState(false);\n\n  const filtered = useMemo(\n    () =>\n      CHARACTERS.filter((c) =>\n        c.toLowerCase().startsWith(text.toLowerCase())\n      ),\n    [text]\n  );\n\n  const complete = (i: number) => {\n    setText(filtered[i]);\n    setIndex(-1);\n    ref.current?.blur();\n  };\n\n  return (\n    <div style={{ position: \"relative\", padding: 0 }}>\n      <RichTextarea\n        ref={ref}\n        rows={1}\n        style={style}\n        onChange={(e) => setText(e.target.value)}\n        value={text}\n        placeholder=\"Please select...\"\n        onFocus={() => setFocused(true)}\n        onBlur={() => setFocused(false)}\n        onKeyDown={(e) => {\n          if (!filtered.length) return;\n          switch (e.code) {\n            case \"ArrowUp\":\n              e.preventDefault();\n              const nextIndex =\n                index === -1 ? filtered.length - 1 : index - 1;\n              setIndex(nextIndex);\n              break;\n            case \"ArrowDown\":\n              e.preventDefault();\n              const prevIndex = index >= filtered.length - 1 ? -1 : index + 1;\n              setIndex(prevIndex);\n              break;\n            case \"Enter\":\n              e.preventDefault();\n            case \"Space\":\n              if (index === -1) break;\n              complete(index);\n              break;\n            case \"Escape\":\n              e.preventDefault();\n              setIndex(-1);\n              break;\n            default:\n              break;\n          }\n        }}\n      />\n      {focused && !!filtered.length && (\n        <Menu index={index} items={filtered} onSelect={complete} />\n      )}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

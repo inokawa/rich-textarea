@@ -1,0 +1,29 @@
+{
+  "components": {
+    "basics-input": {
+      "id": "basics-input",
+      "name": "RichInput",
+      "path": "./stories/basics/Input.stories.tsx",
+      "import": "import { experimental_RichInput as RichInput } from 'rich-textarea';",
+      "stories": {
+        "basics-input--controlled": {
+          "id": "basics-input--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichInput\n      style={style}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichInput>\n  );\n};",
+          "template": [
+            "const Controlled = () => {\n  const [text, setText] = useState(\"Lorem ipsum\");\n  return (\n    <RichInput\n      style={style}\n      onChange={(e) => setText(e.target.value)}\n      value={text}\n    >\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichInput>\n  );\n};"
+          ]
+        },
+        "basics-input--uncontrolled": {
+          "id": "basics-input--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => {\n  return (\n    <RichInput style={style} defaultValue={\"Lorem ipsum\"}>\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichInput>\n  );\n};",
+          "template": [
+            "const Uncontrolled = () => {\n  return (\n    <RichInput style={style} defaultValue={\"Lorem ipsum\"}>\n      {(v) => {\n        return v.split(\"\").map((t, i) => (\n          <span key={i} style={{ color: i % 2 === 0 ? \"red\" : undefined }}>\n            {t}\n          </span>\n        ));\n      }}\n    </RichInput>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
